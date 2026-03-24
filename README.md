@@ -21,7 +21,3 @@ This project provides a simple interface to manage passengers, check train sched
 - **Language**: Java  
 - **Build Tool**: Gradle  
 - **Frameworks/Libraries**: Standard Java libraries (extendable with Gradle dependencies)
-
----
-
-## 📂 Project Structure
